@@ -1,0 +1,8 @@
+# arquivos gerados na compilação
+*.class
+out/
+bin/
+build/
+.idea/
+*.iml
+.vscode/
